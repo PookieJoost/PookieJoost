@@ -7,7 +7,7 @@
   <a href="https://github.com/kittinan/spotify-github-profile">
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31ywfv5qe54kszexmhpzh3tj6mqu&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false">
   </a>
-</p>
+
 </p>
 <img width="4038" height="711" alt="1000053631" src="https://github.com/user-attachments/assets/2e290b16-0260-434a-95a7-acd5020d2f92" />
 
