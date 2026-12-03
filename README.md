@@ -4,7 +4,8 @@
 <img width="99" height="56" alt="1000062474" src="https://github.com/user-attachments/assets/8656cf6a-867c-4532-9bba-f06a363c7521" />
 
 
-<img width="250" height="4096" alt="1000062459" src="https://github.com/user-attachments/assets/ade63420-56d3-4d9c-bf0e-0f10b43fc296" />
+<img width="180" height="180" alt="1000062459" src="https://github.com/user-attachments/assets/62a5bc08-e389-4223-822f-93de0a00ef00" />
+
 
 <p align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
