@@ -2,6 +2,7 @@
 
 
 
+<img width="4096" height="4096" alt="1000066864" src="https://github.com/user-attachments/assets/e2d8cba3-d122-4a76-94a7-84132d63628b" />
 
 <p align="center">
   <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31ywfv5qe54kszexmhpzh3tj6mqu&redirect=true">
